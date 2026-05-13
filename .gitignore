@@ -1,0 +1,19 @@
+# Credenciais e segredos — NUNCA commitar
+.env
+gmail_credentials.json
+gmail_token.json
+
+# Relatórios gerados (output local)
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
